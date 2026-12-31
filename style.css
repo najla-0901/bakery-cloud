@@ -1,0 +1,514 @@
+
+/* =================================
+   RESET DAN PENGATURAN DASAR
+================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f7f4ef;
+    color: #352b25;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* =================================
+   HALAMAN LOGIN
+================================= */
+
+.login-body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #e8ddd1;
+    padding: 20px;
+}
+
+.login-container {
+    background: #f7f4ef;
+    width: 350px;
+    min-height: 530px;
+    padding: 35px 30px;
+    border-radius: 15px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-shadow: 0 8px 25px rgba(65, 43, 28, 0.15);
+}
+
+.login-logo {
+    font-size: 65px;
+    margin-bottom: 25px;
+}
+
+.login-container h1 {
+    color: #593b2b;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.login-subtitle {
+    color: #9b7052;
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+.login-group {
+    text-align: left;
+    margin-bottom: 16px;
+}
+
+.login-group label {
+    display: block;
+    color: #593b2b;
+    margin-bottom: 8px;
+    font-size: 13px;
+}
+
+.login-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d8c4b5;
+    border-radius: 7px;
+    background: white;
+    font-size: 13px;
+}
+
+.login-group input:focus {
+    outline: none;
+    border-color: #805638;
+}
+
+.login-button {
+    width: 100%;
+    margin-top: 12px;
+    padding: 13px;
+    font-size: 15px;
+    background: #805638;
+    color: white;
+    border: none;
+    border-radius: 7px;
+}
+
+.login-button:hover {
+    background: #593b2b;
+}
+
+.login-container small {
+    display: block;
+    margin-top: 28px;
+    color: #9b7052;
+    font-size: 11px;
+}
+
+.login-message {
+    color: #c0392b;
+    margin-top: 12px;
+    font-size: 13px;
+}
+
+/* =================================
+   LAYOUT DASHBOARD
+================================= */
+
+.app {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 245px;
+    min-width: 245px;
+    background: #593b2b;
+    color: white;
+    padding: 25px 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar h2 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.sidebar-subtitle {
+    color: #d8c4b5;
+    font-size: 12px;
+    margin-bottom: 35px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.nav-btn {
+    border: none;
+    background: transparent;
+    color: white;
+    text-align: left;
+    padding: 13px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.nav-btn:hover,
+.nav-btn.active {
+    background: #9b7052;
+}
+
+.logout-button {
+    margin-top: auto;
+    padding: 13px;
+    background: #a54e3c;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.logout-button:hover {
+    background: #873b2d;
+}
+
+/* =================================
+   KONTEN UTAMA
+================================= */
+
+.main-content {
+    flex: 1;
+    padding: 30px;
+    min-width: 0;
+}
+
+.topbar {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    gap: 15px;
+}
+
+.topbar h2 {
+    color: #593b2b;
+}
+
+.topbar p {
+    color: #999;
+    margin-top: 7px;
+    font-size: 13px;
+}
+
+.admin-info {
+    color: #70462e;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* =================================
+   NAVIGASI HALAMAN
+================================= */
+
+.page {
+    display: none;
+}
+
+.page.active {
+    display: block;
+}
+
+.page h3 {
+    margin-bottom: 18px;
+    color: #593b2b;
+}
+
+/* =================================
+   DASHBOARD CARD
+================================= */
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.summary-card {
+    background: white;
+    border-radius: 12px;
+    padding: 22px;
+    box-shadow: 0 3px 12px #00000008;
+    border-left: 4px solid #9b7052;
+}
+
+.summary-card p {
+    color: #888;
+    font-size: 13px;
+}
+
+.summary-card h2 {
+    color: #805638;
+    margin-top: 12px;
+}
+
+/* =================================
+   CONTENT CARD
+================================= */
+
+.content-card {
+    background: white;
+    border-radius: 12px;
+    padding: 22px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 12px #00000008;
+}
+
+/* =================================
+   FORM INPUT
+================================= */
+
+label {
+    display: block;
+    font-weight: bold;
+    font-size: 13px;
+    margin: 12px 0 7px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    background: white;
+    outline: none;
+    font-size: 13px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #9b7052;
+}
+
+textarea {
+    min-height: 85px;
+    resize: vertical;
+}
+
+/* =================================
+   FORM GRID
+================================= */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.form-actions {
+    display: flex;
+    align-items: end;
+    gap: 10px;
+}
+
+/* =================================
+   TOMBOL
+================================= */
+
+.btn-primary,
+.btn-secondary,
+.btn-danger,
+.btn-edit {
+    padding: 11px 17px;
+    border: none;
+    border-radius: 7px;
+    color: white;
+    font-size: 13px;
+}
+
+.btn-primary {
+    background: #805638;
+}
+
+.btn-primary:hover {
+    background: #593b2b;
+}
+
+.btn-secondary {
+    background: #888;
+}
+
+.btn-secondary:hover {
+    background: #666;
+}
+
+.btn-danger {
+    background: #c14e43;
+}
+
+.btn-danger:hover {
+    background: #96372f;
+}
+
+.btn-edit {
+    background: #4d86a5;
+}
+
+.btn-edit:hover {
+    background: #35677f;
+}
+
+/* =================================
+   PENGATURAN
+================================= */
+
+#settingsForm {
+    max-width: 600px;
+}
+
+#settingsForm button {
+    margin-top: 20px;
+}
+
+/* =================================
+   TABEL DATA
+================================= */
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 550px;
+}
+
+th,
+td {
+    padding: 13px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+    font-size: 13px;
+}
+
+th {
+    background: #f5eee8;
+    color: #70462e;
+}
+
+td button {
+    margin: 3px;
+}
+
+/* =================================
+   PERINGATAN STOK
+================================= */
+
+.warning {
+    background: #fff1e9;
+    color: #a44c28;
+    padding: 12px;
+    border-radius: 7px;
+    margin-bottom: 10px;
+    font-size: 13px;
+}
+
+.success {
+    color: #287a4b;
+    background: #e8f6ed;
+    padding: 12px;
+    border-radius: 7px;
+}
+
+.empty {
+    color: #999;
+    padding: 15px 0;
+    font-size: 13px;
+}
+
+/* =================================
+   RESPONSIVE TABLET
+================================= */
+
+@media (max-width: 900px) {
+
+    .summary-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .sidebar {
+        width: 210px;
+        min-width: 210px;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+}
+
+/* =================================
+   RESPONSIVE HP
+================================= */
+
+@media (max-width: 650px) {
+
+    .app {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        min-width: 100%;
+    }
+
+    .sidebar nav {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .logout-button {
+        margin-top: 20px;
+    }
+
+    .main-content {
+        padding: 15px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .summary-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .login-container {
+        width: 100%;
+        max-width: 350px;
+    }
+}
